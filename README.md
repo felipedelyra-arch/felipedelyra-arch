@@ -1,8 +1,8 @@
 # Oi, eu sou o Felipe 👋
 
-Estudante de Cibersegurança na Unimar (Marília/SP) e moro em Tupã. O que mais gosto é da parte defensiva: monitorar, ler log e entender o que aconteceu num ataque. Também trabalho como desenvolvedor autônomo, então acabo vendo segurança dos dois lados, de quem constrói e de quem defende.
+Estudante de Cibersegurança. O que mais gosto é da parte defensiva: monitorar, ler log e entender o que aconteceu num ataque. Também trabalho como desenvolvedor autônomo, então acabo vendo segurança dos dois lados, de quem constrói e de quem defende.
 
-Procurando estágio em segurança (SOC, Blue Team) ou em TI no geral. Remoto ou presencial em Tupã e Marília.
+Procurando estágio em segurança (SOC, Blue Team) ou em TI no geral.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe%20De%20Lyra-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/felipe-de-lyra-4855713b0)
 [![Email](https://img.shields.io/badge/felipedelyra@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:felipedelyra@gmail.com)
